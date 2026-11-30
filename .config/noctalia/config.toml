@@ -44,6 +44,9 @@ enabled = true
 [notification]
 layer = "overlay"
 
+[osd.kinds]
+keyboard_layout = false
+
 [shell]
 avatar_path = "~/.config/avatar"
 clipboard_enabled = false
