@@ -3,3 +3,11 @@
 :root {
   --firefoxcss-control-buttons-margin: 0;
 }
+
+
+/* https://github.com/datguypiko/Firefox-Mod-Blur/pull/245 */
+@media (prefers-color-scheme: light) {
+  :root {
+    --urlbarview-text-color-selected: black !important;
+  }
+}
